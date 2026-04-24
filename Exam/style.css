@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.hero {
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.hero h5 {
+    color: rgba(28, 28, 214, 0.719);
+}
+
+.btn-custom {
+    border-radius: 5px;
+}
+
+.hero-img img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 150px;
+
+
+}
+
+
+
+#sk {
+    color: rgb(17, 71, 231);
+    font-size: x-large;
+    font-weight: 800;
+}
+
+#sk:hover {
+    color: rgb(212, 219, 219);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 24px;
+
+}
+.about-section {
+    padding: 25px 0;
+}
+
+.about-title span {
+    color:rgba(28, 28, 214, 0.719);
+}
+
+.skill-card {
+    border: 1px solid rgb(238, 238, 238);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+    background: white;
+}
+
+.skill-card:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.progress {
+    height: 6px;
+    margin-top: 15px;
+}
+
+
+.service-card {
+    border: 1px solid rgb(220, 214, 214);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.education {
+    border: rgb(220, 214, 214);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+#edu {
+    padding: 70px;
+}
+
+#edu:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section {
+    padding: 80px 0;
+}
+
+.section-title span {
+    color: rgba(28, 28, 214, 0.719);
+}
+
+.contact-box {
+    border: 1px solid white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgb(221,221,221);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.form-control {
+    border-radius: 5px;
+}
+
+.btn-submit {
+    border: 1px solid black;
+    background: transparent;
+    padding: 8px 20px;
+}
